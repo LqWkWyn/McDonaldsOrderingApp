@@ -71,7 +71,7 @@ export async function GET(req, res) {
 
 
 
-   const findResult = await collection.find({ username: username, pass: pass }).toArray();
+   const findResult = await collection.find({ username: username, pass: pass , acc_type: acc_type }).toArray();
 
     console.log('Found documents =>', findResult);
 

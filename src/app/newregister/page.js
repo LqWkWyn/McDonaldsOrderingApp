@@ -47,7 +47,7 @@ export default function Home() {
 
 
 
-    runDBCallAsync(`http://localhost:3000/api/login?username=${username}&pass=${pass}`)
+    runDBCallAsync(`http://localhost:3000/api/login?username=${username}&pass=${pass}&acc_type=${acc_type}`)
 
 
 
@@ -63,6 +63,19 @@ export default function Home() {
     const res = await fetch(url);
 
     const data = await res.json();
+     if (!data) {
+        return res.json({ error: "User not found" });
+      }
+    
+      if (data.acc_type === "manager") {
+        return res.json({ redirect: "/manager/manager.js" });
+      }
+    
+      if (data.acc_type === "customer") {
+        return res.json({ redirect: "/customer/customer.js" });
+      }
+    
+      return res.json({ error: "Invalid role" });
 
 
 
@@ -82,6 +95,7 @@ export default function Home() {
     }
 
   }
+  
 
 
 
@@ -212,7 +226,7 @@ export default function Home() {
             <Button
 
                 type="submit"
-                  onClick={() => router.push('/dashboard')}
+                  //onClick={() => router.push('/dashboard')}
        
 
                 fullWidth
