@@ -1,0 +1,84 @@
+.pageWrap {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #FFC72C 0%, #DA291C 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.paperCard {
+  padding: 32px;
+  border-radius: 24px;
+}
+
+.headerBox {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.headerTitle {
+  font-weight: 700;
+  color: #DA291C;
+  margin-bottom: 8px;
+}
+
+.headerSubtitle {
+  color: #555;
+}
+
+.alertError {
+  margin-bottom: 16px;
+  padding: 16px;
+  background-color: #ffebee;
+  border-radius: 8px;
+  border: 1px solid #DA291C;
+}
+
+.alertSuccess {
+  margin-bottom: 16px;
+  padding: 16px;
+  background-color: #e8f5e9;
+  border-radius: 8px;
+  border: 1px solid #4caf50;
+}
+
+.textField :global(.MuiOutlinedInput-root) {
+  transition: border-color 0.2s ease;
+}
+
+.textField :global(.MuiOutlinedInput-root:hover fieldset) {
+  border-color: #FFC72C;
+}
+
+.textField :global(.MuiOutlinedInput-root.Mui-focused fieldset) {
+  border-color: #DA291C;
+}
+
+.primaryButton {
+  margin-top: 24px;
+  margin-bottom: 16px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  background-color: #DA291C;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border-radius: 16px;
+}
+
+.primaryButton:hover {
+  background-color: #B71C1C;
+}
+
+.linkBox {
+  text-align: center;
+}
+
+.linkButton {
+  color: #DA291C;
+  font-weight: 700;
+}
+
+.linkButton:hover {
+  background-color: #FFF8E1;
+}

@@ -1,0 +1,140 @@
+.page {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.header {
+  background-color: #DA291C;
+  padding: 16px 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.headerTitle {
+  font-weight: 700;
+  color: #FFC72C;
+}
+
+.container {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.sectionTitle {
+  margin-bottom: 24px;
+  font-weight: 700;
+  color: #DA291C;
+}
+
+.alertError {
+  margin-bottom: 16px;
+  padding: 16px;
+  background-color: #ffebee;
+  border-radius: 12px;
+  border: 2px solid #DA291C;
+  font-weight: 700;
+}
+
+.alertSuccess {
+  margin-bottom: 16px;
+  padding: 16px;
+  background-color: #4caf50;
+  border-radius: 12px;
+  color: white;
+  font-weight: 700;
+}
+
+.summaryCard {
+  padding: 24px;
+  margin-bottom: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.summaryTitle {
+  margin-bottom: 16px;
+  font-weight: 700;
+  color: #DA291C;
+}
+
+.summaryRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.totalRow {
+  border-top: 2px solid #FFC72C;
+  margin-top: 16px;
+  padding-top: 16px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.totalLabel,
+.totalValue {
+  font-weight: 700;
+}
+
+.emailField :global(.MuiOutlinedInput-root:hover fieldset) {
+  border-color: #FFC72C;
+}
+
+.emailField :global(.MuiOutlinedInput-root.Mui-focused fieldset) {
+  border-color: #DA291C;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}
+
+.confirmBtn {
+  padding: 12px 0 !important;
+  background-color: #DA291C !important;
+  font-weight: 700 !important;
+  font-size: 1.1rem !important;
+  border-radius: 12px !important;
+}
+
+.confirmBtn:hover {
+  background-color: #B71C1C !important;
+}
+
+.backBtn {
+  padding: 12px 0 !important;
+  border-color: #DA291C !important;
+  color: #DA291C !important;
+  font-weight: 700 !important;
+  font-size: 1.1rem !important;
+  border-radius: 12px !important;
+}
+
+.backBtn:hover {
+  border-color: #B71C1C !important;
+  background-color: #FFF8E1 !important;
+}
+
+.emptyContainer {
+  padding-top: 64px;
+  padding-bottom: 64px;
+  text-align: center;
+}
+
+.emptyTitle {
+  margin-bottom: 16px;
+  color: #DA291C;
+  font-weight: 700 !important;
+}
+
+.emptyButton {
+  padding: 12px 32px !important;
+  background-color: #DA291C !important;
+  font-weight: 700 !important;
+  font-size: 1.1rem !important;
+  border-radius: 12px !important;
+}
+
+.emptyButton:hover {
+  background-color: #B71C1C !important;
+}

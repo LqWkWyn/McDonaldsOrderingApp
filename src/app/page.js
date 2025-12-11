@@ -1,175 +1,70 @@
 'use client';
 
-import * as React from 'react';
-
-import Avatar from '@mui/material/Avatar';
-
 import Button from '@mui/material/Button';
-
-
-import TextField from '@mui/material/TextField';
-
-import FormControlLabel from '@mui/material/FormControlLabel';
-
-import Checkbox from '@mui/material/Checkbox';
-
-import Link from '@mui/material/Link';
-
 import Container from '@mui/material/Container';
-
 import Box from '@mui/material/Box';
-import { useRouter } from 'next/navigation';
+import Typography from '@mui/material/Typography';
+import Paper from '@mui/material/Paper';
+import styles from './home.module.css';
 
-
-export default function Home() {
-
-  const router = useRouter();
-
-  const handleSubmit = (event) => {
-    
-
-
-    console.log("handling submit");
-
-    event.preventDefault();
-
-    const data = new FormData(event.currentTarget);
-
-
-
-    let username = data.get('username')
-
-    let pass = data.get('pass')
-
-
-    console.log("Sent username:" + username)
-
-    console.log("Sent pass:" + pass)
-
-
-
-    runDBCallAsync(`http://localhost:3000/api/login?username=${username}&pass=${pass}`)
-
-
-
-
-
-  }; // end handle submit
-
-
-  async function runDBCallAsync(url) {
-
-    
-
-    const res = await fetch(url);
-
-    const data = await res.json();
-
-
-
-
-    if(data.data== "valid"){
-
-      console.log("login is valid!")
-   
-
-
-
-
-    } else {
-
-
-      console.log("not valid  ")
-
-    }
-
-  }
-
-
-
-
+export default function HomePage() {
   return (
-
-      <Container maxWidth="sm">
-
-        <Box sx={{ height: '100vh' }} >
-
-
-          <Box component="form" onSubmit={handleSubmit} noValidate sx={{ mt: 1 }}>
-
-            <TextField
-
-                margin="normal"
-
-                required
-
-                fullWidth
-
-                id="username"
-
-                label="username Address"
-
-                name="username"
-
-                autoComplete="username"
-
-                autoFocus
-
-            />
-
-            <TextField
-
-                margin="normal"
-
-                required
-
-                fullWidth
-
-                name="pass"
-
-                label="Pass"
-
-                type="pass"
-
-                id="pass"
-
-                autoComplete="current-password"
-
-            />
-
-            <FormControlLabel
-
-                control={<Checkbox value="remember" color="primary" />}
-
-                label="Remember me"
-
-            />
-
+    <Box className={styles.page}>
+      <Container maxWidth="md">
+        <Paper elevation={8} className={styles.heroCard}>
+          <Typography variant="h3" className={styles.title}>
+            McDonald's Ordering
+          </Typography>
+          <Typography variant="h6" className={styles.subtitle}>
+            I'm Lovin' It! Fast and Easy Online Ordering
+          </Typography>
+          <Box className={styles.actions}>
             <Button
-
-                type="submit"
-                  onClick={() => router.push('/dashboard')}
-            
-
-                fullWidth
-
-                variant="contained"
-
-                sx={{ mt: 3, mb: 2 }}
-
+              variant="contained"
+              href="/login"
+              className={styles.primaryButton}
             >
-
               Sign In
-
             </Button>
-
+            <Button
+              variant="outlined"
+              href="/register"
+              className={styles.secondaryButton}
+            >
+              Create Account
+            </Button>
           </Box>
+        </Paper>
 
-        </Box>
-
+        <Paper elevation={4} className={styles.aboutCard}>
+          <Typography variant="h4" className={styles.aboutTitle}>
+            About McDonald's
+          </Typography>
+          <Typography variant="body1" className={styles.aboutText}>
+            McDonald's is a global leader in the fast-food industry, committed to providing quality food and exceptional customer service. With a presence in over 100 countries, we serve millions of customers every day.
+          </Typography>
+          <Typography variant="body1" className={styles.aboutText}>
+            Our mission is to deliver great food at great value. We use fresh, high-quality ingredients and maintain rigorous standards for food safety and preparation. When you order from McDonald's, you can trust that you're getting a delicious meal prepared with care.
+          </Typography>
+          <Typography variant="h6" className={styles.aboutSubtitle}>
+            Why Order Online?
+          </Typography>
+          <Box className={styles.reasonsList}>
+            <Typography variant="body2" className={styles.reasonItem}>
+              Save time with quick and easy online ordering
+            </Typography>
+            <Typography variant="body2" className={styles.reasonItem}>
+              Browse our full menu and view detailed information
+            </Typography>
+            <Typography variant="body2" className={styles.reasonItem}>
+              Convenient payment options and secure checkout
+            </Typography>
+            <Typography variant="body2" className={styles.reasonItem}>
+              Track your order in real-time
+            </Typography>
+          </Box>
+        </Paper>
       </Container>
-
-  ); // end return
-
+    </Box>
+  );
 }
-

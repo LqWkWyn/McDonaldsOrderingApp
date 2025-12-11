@@ -1,0 +1,137 @@
+.page {
+  min-height: 100vh;
+  background: #f5f5f5;
+}
+
+.header {
+  background-color: #DA291C;
+  padding: 16px 24px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.headerTitle {
+  font-weight: 700;
+  color: #FFC72C;
+}
+
+.headerBrand {
+  text-decoration: none !important;
+  padding: 0 !important;
+  min-width: 0 !important;
+}
+
+.headerActions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.headerButton {
+  background-color: #FFC72C !important;
+  color: #000 !important;
+  font-weight: 700 !important;
+}
+
+.headerButton:hover {
+  background-color: #FFB000 !important;
+}
+
+.signOutButton {
+  border-color: #fff !important;
+  color: #fff !important;
+  font-weight: 700 !important;
+}
+
+.signOutButton:hover {
+  border-color: #FFC72C !important;
+  color: #FFC72C !important;
+}
+
+.container {
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+.sectionTitle {
+  margin-bottom: 24px;
+  font-weight: 700;
+  color: #DA291C;
+}
+
+.statRow {
+  display: flex;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.statCard {
+  padding: 24px;
+  flex: 1;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.statLabel {
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.statValueRed {
+  font-weight: 700;
+  color: #DA291C;
+}
+
+.statValueYellow {
+  font-weight: 700;
+  color: #FFC72C;
+}
+
+.tableContainer {
+  border-radius: 12px !important;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1) !important;
+}
+
+.tableHeadRow {
+  background-color: #DA291C;
+}
+
+.tableHeadCell {
+  color: white !important;
+  font-weight: 700 !important;
+}
+
+.tableRow:hover {
+  background-color: #FFF8E1;
+}
+
+.emptyState {
+  padding: 32px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.emptyText {
+  color: #666;
+}
+
+.orderId {
+  font-weight: 700 !important;
+}
+
+.productItem {
+  padding: 8px 0;
+}
+
+.orderTotal {
+  font-weight: 700 !important;
+  color: #DA291C !important;
+}
+
+.orderDate {
+  font-size: 0.875rem !important;
+}
