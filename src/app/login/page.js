@@ -23,7 +23,7 @@ export default function LoginPage() {
     console.log('Sent username:', username);
     console.log('Sent pass:', pass);
 
-    runDBCallAsync(`http://localhost:3000/api/login?username=${encodeURIComponent(username)}&pass=${encodeURIComponent(pass)}`);
+    runDBCallAsync(`/api/login?username=${encodeURIComponent(username)}&pass=${encodeURIComponent(pass)}`);
   };
 
   function runDBCallAsync(url) {
